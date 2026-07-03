@@ -2,10 +2,7 @@
 
 # 🌿 ANL — Agent‑Native Lifestyle
 
-### Real use cases built with **[ANA](https://github.com/tykimos/agent-native-agent)** — the Agent‑Native Agent.
-
-ANL (read: **Anel**) is how working, learning, creating, consuming, and daily routines change
-when an agent can **watch context, converse, decide, act, and keep improving** the tools around you.
+### Real lifestyles built with **[ANA](https://github.com/tykimos/agent-native-agent)** — apps you grow by talking.
 
 [![Engine: ANA](https://img.shields.io/badge/engine-ANA-CC785C?style=for-the-badge)](https://github.com/tykimos/agent-native-agent)
 [![Stars](https://img.shields.io/github/stars/tykimos/agent-native-lifestyle?style=for-the-badge&logo=github&color=CC785C)](https://github.com/tykimos/agent-native-lifestyle/stargazers)
@@ -14,18 +11,20 @@ when an agent can **watch context, converse, decide, act, and keep improving** t
 
 **English** · [한국어](README.ko.md)
 
+![ANL — real lifestyles built with ANA](docs/assets/hero.gif)
+
 </div>
 
 ---
 
-## ANA vs ANL
+## What is ANL?
 
 **ANA** is the *engine* — an agent‑native **agent**. **ANL** is the *outcome* — an agent‑native **lifestyle**.
 
-> **ANA is an agent for Agent‑Native Lifestyle.**
-> Build the agent with **[ANA](https://github.com/tykimos/agent-native-agent)**; collect the lifestyle here.
+> **ANA is an agent for the Agent‑Native Lifestyle.**
+> Build the app with **[ANA →](https://github.com/tykimos/agent-native-agent)**; collect the lifestyle here.
 
-This repository is a **gallery of concrete cases**. Each one shows a real routine that changed because an ANA could act on your behalf — not a demo of a product, but a shift in how someone works or lives.
+You **watch** a live dashboard and **converse** with a coding agent that is the app's runtime. Ask for a change and it rewrites the app — no deploy, every device synced. This repository is a **gallery of concrete cases**: real routines that changed because an ANA could watch, decide, and act on your behalf.
 
 ---
 
@@ -34,7 +33,8 @@ This repository is a **gallery of concrete cases**. Each one shows a real routin
 | Case | Lifestyle shift | What the ANA does |
 |---|---|---|
 | [**Work Secretary**](cases/work-secretary/) | 6 scattered channels → one board you operate by talking | Watches mail · Slack · KakaoTalk · approvals · calendar · SMS; drafts replies, proposes actions, syncs every device |
-| _your case_ | … | … |
+| [**Weekly Family Planner**](cases/weekly-planner/) | A shared schedule you grow by talking, not by tapping cells | Keeps a time × day × family grid; you say "민준 Thu 7pm English" → it proposes → you approve → it's on the grid and synced |
+| [**Autonomous Scientist**](cases/autonomous-scientist/) | ML competitions run themselves on a console you watch | Tracks Competitions · Tasks · Research · Trends; the agent trains, submits, and reflects scores back on a timeline |
 
 More coming. **[Add yours →](#contribute-a-case)**
 
@@ -52,13 +52,6 @@ Every case answers the same six questions, so lifestyle shifts stay comparable:
 - **Result** — what became easier, faster, or newly possible
 
 Template: [`cases/_TEMPLATE.md`](cases/_TEMPLATE.md).
-
----
-
-## Example Domains
-
-Work queues & inbox ops · family and personal planning · learning & review loops ·
-creative publishing · order / customer / approval desks · health, finance, travel & subscription routines.
 
 ---
 
