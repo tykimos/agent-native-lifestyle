@@ -6,7 +6,7 @@
 
 [![Engine: ANA](https://img.shields.io/badge/engine-ANA-CC785C?style=for-the-badge)](https://github.com/tykimos/agent-native-agent)
 [![Stars](https://img.shields.io/github/stars/tykimos/agent-native-lifestyle?style=for-the-badge&logo=github&color=CC785C)](https://github.com/tykimos/agent-native-lifestyle/stargazers)
-[![License: MIT](https://img.shields.io/badge/License-MIT-1f6feb?style=for-the-badge)](LICENSE)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-1f6feb?style=for-the-badge)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/add%20your%20case-welcome-22c55e?style=for-the-badge)](#contribute-a-case)
 
 **English** · [한국어](README.ko.md)
@@ -69,4 +69,6 @@ New to ANA? Start with the engine → **[github.com/tykimos/agent-native-agent](
 
 ## License
 
-[MIT](LICENSE) © [tykimos](https://github.com/tykimos)
+[AGPL-3.0](LICENSE) © [tykimos](https://github.com/tykimos) · AI Factory Inc.
+
+Free to use, modify, and self-host. If you run a modified version as a network service, AGPL §13 requires you to publish your source. Building something closed-source or hosted? A **[commercial license](COMMERCIAL.md)** is available.
